@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="TripAdvisor Clone - a demo travel discovery platform">
+<title>Home | Wanderly (TripAdvisor Clone)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="index">
+<div id="site-header"></div>
+<main id="main">
+<section class="hero">
+  <div class="hero-overlay"></div>
+  <div class="container hero-inner">
+    <span class="eyebrow">&#9992; Over 2 million places to explore</span>
+    <h1>Explore the World. <span>Find Your Next Adventure.</span></h1>
+    <p>Discover amazing destinations, handpicked hotels, unforgettable restaurants and thrilling experiences, all in one place.</p>
+    <form class="hero-search" id="heroSearch" novalidate>
+      <div class="tabs" role="tablist" id="heroTabs">
+        <button type="button" class="tab active" data-target="destinations.html">Destinations</button>
+        <button type="button" class="tab" data-target="hotels.html">Hotels</button>
+        <button type="button" class="tab" data-target="restaurants.html">Restaurants</button>
+        <button type="button" class="tab" data-target="activities.html">Things to Do</button>
+      </div>
+      <div class="hero-search-row">
+        <div class="field"><label for="hs-q">Where to?</label><input id="hs-q" type="search" placeholder="Try Bali, Paris, Sushi, Hiking..." list="suggest" autocomplete="off"></div>
+        <datalist id="suggest"></datalist>
+        <button class="btn btn-primary btn-lg" type="submit">&#128269; Search</button>
+      </div>
+      <p class="form-error" id="hs-error" hidden>Please type a place or keyword to search.</p>
+    </form>
+    <ul class="hero-stats">
+      <li><b>8M+</b> Reviews</li><li><b>190+</b> Countries</li><li><b>500K</b> Hotels</li><li><b>4.8&#9733;</b> App rating</li>
+    </ul>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-head"><div><h2>Popular destinations</h2><p>Places travellers are loving right now.</p></div><a class="link-arrow" href="destinations.html">See all &rarr;</a></div>
+    <div class="grid" id="home-destinations"></div>
+  </div>
+</section>
+
+<section class="section alt">
+  <div class="container">
+    <div class="section-head"><div><h2>Trending travel destinations</h2><p>Scroll through this week's most-searched getaways.</p></div></div>
+    <div class="scroller" id="home-trending"></div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-head"><div><h2>Recommended hotels &amp; resorts</h2><p>Stay somewhere you'll never forget.</p></div><a class="link-arrow" href="hotels.html">All hotels &rarr;</a></div>
+    <div class="grid" id="home-hotels"></div>
+  </div>
+</section>
+
+<section class="section alt">
+  <div class="container">
+    <div class="section-head"><div><h2>Popular restaurants</h2><p>Taste the world, one table at a time.</p></div><a class="link-arrow" href="restaurants.html">All restaurants &rarr;</a></div>
+    <div class="grid" id="home-restaurants"></div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-head"><div><h2>Top-rated attractions</h2><p>Experiences that earn five-star reviews.</p></div><a class="link-arrow" href="activities.html">All activities &rarr;</a></div>
+    <div class="grid" id="home-activities"></div>
+  </div>
+</section>
+
+<section class="section inspiration">
+  <div class="container">
+    <div class="section-head"><div><h2>Travel inspiration</h2><p>Find the trip style that suits you.</p></div></div>
+    <div class="insp-grid" id="home-inspiration"></div>
+  </div>
+</section>
+
+<section class="section alt" id="offers">
+  <div class="container">
+    <div class="section-head"><div><h2>Special travel offers</h2><p>Limited-time deals. Use the code at checkout (demo).</p></div></div>
+    <div class="offers" id="home-offers"></div>
+  </div>
+</section>
+
+<section class="section" id="book">
+  <div class="container booking-home">
+    <div>
+      <h2>Plan your stay in seconds</h2>
+      <p class="muted">Pick a hotel, choose dates and guests, and preview your price. This is a frontend demo: no real payment or booking system is connected.</p>
+      <ul class="check-list"><li>Free cancellation on most stays</li><li>Instant price preview</li><li>No hidden fees in this demo</li></ul>
+    </div>
+    <form class="card booking-form" id="quickBook" novalidate>
+      <div class="field"><label for="qb-hotel">Destination / Hotel</label><select id="qb-hotel"></select></div>
+      <div class="two">
+        <div class="field"><label for="qb-in">Check-in</label><input type="date" id="qb-in"></div>
+        <div class="field"><label for="qb-out">Check-out</label><input type="date" id="qb-out"></div>
+      </div>
+      <button class="btn btn-primary btn-block" type="submit">Continue to booking</button>
+      <p class="form-error" id="qb-error" hidden></p>
+    </form>
+  </div>
+</section>
+
+<section class="section alt">
+  <div class="container">
+    <div class="section-head"><div><h2>What travellers say</h2><p>Real stories (sample data) from our community.</p></div><button class="btn btn-outline" data-action="review">&#9998; Write a review</button></div>
+    <div class="grid" id="home-reviews"></div>
+  </div>
+</section>
+
+<section class="newsletter">
+  <div class="container">
+    <h2>Get travel deals in your inbox</h2>
+    <p>Join 250,000+ explorers receiving weekly inspiration.</p>
+    <form class="newsletter-form" id="newsletterForm" novalidate>
+      <input type="email" id="nl-email" placeholder="Enter your email address" aria-label="Email address">
+      <button class="btn btn-dark" type="submit">Subscribe</button>
+    </form>
+    <p class="form-error" id="nl-error" hidden></p>
+  </div>
+</section>
+</main>
+<div id="site-footer"></div>
+<div id="site-modals"></div>
+<div id="toast-wrap" aria-live="polite"></div>
+<button id="backToTop" class="to-top" aria-label="Back to top">&#8593;</button>
+<script src="js/script.js"></script>
+</body>
+</html>
+
+
+

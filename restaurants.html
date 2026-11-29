@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="TripAdvisor Clone - a demo travel discovery platform">
+<title>Restaurants | Wanderly (TripAdvisor Clone)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="restaurants">
+<div id="site-header"></div>
+<main id="main">
+<section class="page-hero page-hero-restaurants">
+  <div class="container">
+    <h1>Discover great restaurants</h1>
+    <p>From street food to fine dining, find your next favourite meal.</p>
+  </div>
+</section>
+<section class="section">
+  <div class="container">
+    <form class="filter-bar" id="filters" onsubmit="return false">
+      <div class="field grow"><label for="f-q">Search</label><input type="search" id="f-q" placeholder="Search by name, place or keyword..."></div>
+      <div class="field"><label for="f-cat">Cuisine</label><select id="f-cat"><option value="all">All cuisines</option></select></div>
+      <div class="field"><label for="f-loc">Location</label><select id="f-loc"><option value="all">All locations</option></select></div>
+      <div class="field"><label for="f-price">Price</label><select id="f-price"><option value="0">Any price</option><option value="1">$ Cheap</option><option value="2">$$ Moderate</option><option value="3">$$$ Upscale</option><option value="4">$$$$ Fine dining</option></select></div>
+      <div class="field"><label for="f-rating">Min rating</label><select id="f-rating"><option value="0">Any rating</option><option value="3.5">3.5+</option><option value="4">4.0+</option><option value="4.5">4.5+</option></select></div>
+
+      <button type="button" class="btn btn-outline" id="f-reset">Reset</button>
+    </form>
+    <div class="chips" id="chips"></div>
+    <div class="result-meta"><span id="result-count"></span><span class="muted"></span></div>
+    <div class="grid" id="results"></div>
+    <div class="empty" id="empty" hidden>
+      <div class="empty-icon">&#128269;</div>
+      <h3>No results found</h3>
+      <p>We couldn't find anything matching your search. Try different keywords or reset the filters.</p>
+      <button class="btn btn-primary" id="empty-reset">Clear filters</button>
+    </div>
+  </div>
+</section>
+</main>
+<div id="site-footer"></div>
+<div id="site-modals"></div>
+<div id="toast-wrap" aria-live="polite"></div>
+<button id="backToTop" class="to-top" aria-label="Back to top">&#8593;</button>
+<script src="js/script.js"></script>
+</body>
+</html>

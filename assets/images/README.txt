@@ -1,0 +1,1 @@
+Images are loaded from Unsplash (see js/script.js). If offline, a built-in SVG fallback is shown. You can drop local images here and change the img() helper.
